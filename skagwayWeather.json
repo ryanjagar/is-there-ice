@@ -14,54 +14,6 @@
     ],
     "base": "stations",
     "main": {
-      "temp": 3.97,
-      "feels_like": 2.72,
-      "temp_min": 3.97,
-      "temp_max": 6.01,
-      "pressure": 1010,
-      "humidity": 93,
-      "sea_level": 1010,
-      "grnd_level": 1009
-    },
-    "visibility": 10000,
-    "wind": {
-      "speed": 1.54,
-      "deg": 30
-    },
-    "rain": {
-      "1h": 0.44
-    },
-    "clouds": {
-      "all": 100
-    },
-    "dt": 1795157124,
-    "sys": {
-      "type": 1,
-      "id": 7704,
-      "country": "US",
-      "sunrise": 1795107963,
-      "sunset": 1795134459
-    },
-    "timezone": -32400,
-    "id": 5846893,
-    "name": "Haines",
-    "cod": 200
-  },
-  {
-    "coord": {
-      "lon": -135.3153,
-      "lat": 59.4554
-    },
-    "weather": [
-      {
-        "id": 500,
-        "main": "Rain",
-        "description": "light rain",
-        "icon": "10n"
-      }
-    ],
-    "base": "stations",
-    "main": {
       "temp": 5.01,
       "feels_like": 3.36,
       "temp_min": 5.01,
@@ -469,6 +421,51 @@
       "country": "US",
       "sunrise": 1795886776,
       "sunset": 1795911163
+    },
+    "timezone": -32400,
+    "id": 5846893,
+    "name": "Haines",
+    "cod": 200
+  },
+  {
+    "coord": {
+      "lon": -135.3153,
+      "lat": 59.4554
+    },
+    "weather": [
+      {
+        "id": 804,
+        "main": "Clouds",
+        "description": "overcast clouds",
+        "icon": "04n"
+      }
+    ],
+    "base": "stations",
+    "main": {
+      "temp": 0.97,
+      "feels_like": 0.97,
+      "temp_min": 0.01,
+      "temp_max": 0.97,
+      "pressure": 1011,
+      "humidity": 93,
+      "sea_level": 1011,
+      "grnd_level": 1010
+    },
+    "visibility": 10000,
+    "wind": {
+      "speed": 0,
+      "deg": 0
+    },
+    "clouds": {
+      "all": 100
+    },
+    "dt": 1796022035,
+    "sys": {
+      "type": 1,
+      "id": 7704,
+      "country": "US",
+      "sunrise": 1795973300,
+      "sunset": 1795997480
     },
     "timezone": -32400,
     "id": 5846893,
