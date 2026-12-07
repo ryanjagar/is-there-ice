@@ -10,57 +10,6 @@
         "main": "Snow",
         "description": "light snow",
         "icon": "13n"
-      },
-      {
-        "id": 701,
-        "main": "Mist",
-        "description": "mist",
-        "icon": "50n"
-      }
-    ],
-    "base": "stations",
-    "main": {
-      "temp": -8.76,
-      "feels_like": -8.76,
-      "temp_min": -9.06,
-      "temp_max": -8.07,
-      "pressure": 1006,
-      "humidity": 91,
-      "sea_level": 1006,
-      "grnd_level": 910
-    },
-    "visibility": 9656,
-    "wind": {
-      "speed": 1.03,
-      "deg": 230
-    },
-    "clouds": {
-      "all": 100
-    },
-    "dt": 1795675828,
-    "sys": {
-      "type": 1,
-      "id": 983,
-      "country": "CA",
-      "sunrise": 1795627699,
-      "sunset": 1795651625
-    },
-    "timezone": -25200,
-    "id": 6180550,
-    "name": "Whitehorse",
-    "cod": 200
-  },
-  {
-    "coord": {
-      "lon": -135.1159,
-      "lat": 60.6836
-    },
-    "weather": [
-      {
-        "id": 600,
-        "main": "Snow",
-        "description": "light snow",
-        "icon": "13n"
       }
     ],
     "base": "stations",
@@ -449,6 +398,54 @@
       "country": "CA",
       "sunrise": 1796579493,
       "sunset": 1796601117
+    },
+    "timezone": -25200,
+    "id": 6180550,
+    "name": "Whitehorse",
+    "cod": 200
+  },
+  {
+    "coord": {
+      "lon": -135.1159,
+      "lat": 60.6836
+    },
+    "weather": [
+      {
+        "id": 600,
+        "main": "Snow",
+        "description": "light snow",
+        "icon": "13d"
+      }
+    ],
+    "base": "stations",
+    "main": {
+      "temp": -1.64,
+      "feels_like": -8.64,
+      "temp_min": -1.84,
+      "temp_max": -1.47,
+      "pressure": 992,
+      "humidity": 86,
+      "sea_level": 992,
+      "grnd_level": 900
+    },
+    "visibility": 10000,
+    "wind": {
+      "speed": 9.77,
+      "deg": 160
+    },
+    "snow": {
+      "1h": 0.38
+    },
+    "clouds": {
+      "all": 75
+    },
+    "dt": 1796674520,
+    "sys": {
+      "type": 1,
+      "id": 983,
+      "country": "CA",
+      "sunrise": 1796665999,
+      "sunset": 1796687462
     },
     "timezone": -25200,
     "id": 6180550,
