@@ -9,54 +9,6 @@
         "id": 600,
         "main": "Snow",
         "description": "light snow",
-        "icon": "13d"
-      }
-    ],
-    "base": "stations",
-    "main": {
-      "temp": -7.68,
-      "feels_like": -10.59,
-      "temp_min": -8.23,
-      "temp_max": -7.47,
-      "pressure": 1006,
-      "humidity": 79,
-      "sea_level": 1006,
-      "grnd_level": 911
-    },
-    "visibility": 10000,
-    "wind": {
-      "speed": 1.54,
-      "deg": 340
-    },
-    "snow": {
-      "1h": 0.13
-    },
-    "clouds": {
-      "all": 75
-    },
-    "dt": 1796945657,
-    "sys": {
-      "type": 1,
-      "id": 983,
-      "country": "CA",
-      "sunrise": 1796925490,
-      "sunset": 1796946527
-    },
-    "timezone": -25200,
-    "id": 6180550,
-    "name": "Whitehorse",
-    "cod": 200
-  },
-  {
-    "coord": {
-      "lon": -135.1159,
-      "lat": 60.6836
-    },
-    "weather": [
-      {
-        "id": 600,
-        "main": "Snow",
-        "description": "light snow",
         "icon": "13n"
       }
     ],
@@ -450,6 +402,51 @@
       "country": "CA",
       "sunrise": 1797703695,
       "sunset": 1797724023
+    },
+    "timezone": -25200,
+    "id": 6180550,
+    "name": "Whitehorse",
+    "cod": 200
+  },
+  {
+    "coord": {
+      "lon": -135.1159,
+      "lat": 60.6836
+    },
+    "weather": [
+      {
+        "id": 600,
+        "main": "Snow",
+        "description": "light snow",
+        "icon": "13n"
+      }
+    ],
+    "base": "stations",
+    "main": {
+      "temp": -12.47,
+      "feels_like": -12.47,
+      "temp_min": -12.47,
+      "temp_max": -12.47,
+      "pressure": 1012,
+      "humidity": 85,
+      "sea_level": 1012,
+      "grnd_level": 913
+    },
+    "visibility": 10000,
+    "wind": {
+      "speed": 1.03,
+      "deg": 350
+    },
+    "clouds": {
+      "all": 100
+    },
+    "dt": 1797771235,
+    "sys": {
+      "type": 1,
+      "id": 983,
+      "country": "CA",
+      "sunrise": 1797790135,
+      "sunset": 1797810441
     },
     "timezone": -25200,
     "id": 6180550,
