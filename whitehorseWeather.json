@@ -14,51 +14,6 @@
     ],
     "base": "stations",
     "main": {
-      "temp": -3.47,
-      "feels_like": -8.64,
-      "temp_min": -3.47,
-      "temp_max": -3.47,
-      "pressure": 986,
-      "humidity": 93,
-      "sea_level": 986,
-      "grnd_level": 893
-    },
-    "visibility": 10000,
-    "wind": {
-      "speed": 4.12,
-      "deg": 170
-    },
-    "clouds": {
-      "all": 75
-    },
-    "dt": 1797302935,
-    "sys": {
-      "type": 1,
-      "id": 983,
-      "country": "CA",
-      "sunrise": 1797271412,
-      "sunset": 1797292023
-    },
-    "timezone": -25200,
-    "id": 6180550,
-    "name": "Whitehorse",
-    "cod": 200
-  },
-  {
-    "coord": {
-      "lon": -135.1159,
-      "lat": 60.6836
-    },
-    "weather": [
-      {
-        "id": 803,
-        "main": "Clouds",
-        "description": "broken clouds",
-        "icon": "04n"
-      }
-    ],
-    "base": "stations",
-    "main": {
       "temp": -10.47,
       "feels_like": -17.26,
       "temp_min": -15.85,
@@ -447,6 +402,51 @@
       "country": "CA",
       "sunrise": 1798049419,
       "sunset": 1798069730
+    },
+    "timezone": -25200,
+    "id": 6180550,
+    "name": "Whitehorse",
+    "cod": 200
+  },
+  {
+    "coord": {
+      "lon": -135.1159,
+      "lat": 60.6836
+    },
+    "weather": [
+      {
+        "id": 802,
+        "main": "Clouds",
+        "description": "scattered clouds",
+        "icon": "03n"
+      }
+    ],
+    "base": "stations",
+    "main": {
+      "temp": -5.47,
+      "feels_like": -12.47,
+      "temp_min": -13.62,
+      "temp_max": -5.47,
+      "pressure": 993,
+      "humidity": 86,
+      "sea_level": 993,
+      "grnd_level": 897
+    },
+    "visibility": 10000,
+    "wind": {
+      "speed": 8.23,
+      "deg": 170
+    },
+    "clouds": {
+      "all": 40
+    },
+    "dt": 1798122324,
+    "sys": {
+      "type": 1,
+      "id": 983,
+      "country": "CA",
+      "sunrise": 1798135835,
+      "sunset": 1798156172
     },
     "timezone": -25200,
     "id": 6180550,
