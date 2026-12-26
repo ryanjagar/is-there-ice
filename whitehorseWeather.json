@@ -14,52 +14,6 @@
     ],
     "base": "stations",
     "main": {
-      "temp": -8.47,
-      "feels_like": -15.47,
-      "temp_min": -8.47,
-      "temp_max": -8.47,
-      "pressure": 1001,
-      "humidity": 86,
-      "sea_level": 1001,
-      "grnd_level": 905
-    },
-    "visibility": 3219,
-    "wind": {
-      "speed": 10.29,
-      "deg": 160,
-      "gust": 13.38
-    },
-    "clouds": {
-      "all": 100
-    },
-    "dt": 1797442641,
-    "sys": {
-      "type": 1,
-      "id": 983,
-      "country": "CA",
-      "sunrise": 1797444342,
-      "sunset": 1797464806
-    },
-    "timezone": -25200,
-    "id": 6180550,
-    "name": "Whitehorse",
-    "cod": 200
-  },
-  {
-    "coord": {
-      "lon": -135.1159,
-      "lat": 60.6836
-    },
-    "weather": [
-      {
-        "id": 600,
-        "main": "Snow",
-        "description": "light snow",
-        "icon": "13n"
-      }
-    ],
-    "base": "stations",
-    "main": {
       "temp": -1.47,
       "feels_like": -8.47,
       "temp_min": -1.47,
@@ -447,6 +401,51 @@
       "country": "CA",
       "sunrise": 1798222246,
       "sunset": 1798242619
+    },
+    "timezone": -25200,
+    "id": 6180550,
+    "name": "Whitehorse",
+    "cod": 200
+  },
+  {
+    "coord": {
+      "lon": -135.1159,
+      "lat": 60.6836
+    },
+    "weather": [
+      {
+        "id": 804,
+        "main": "Clouds",
+        "description": "overcast clouds",
+        "icon": "04n"
+      }
+    ],
+    "base": "stations",
+    "main": {
+      "temp": -11.47,
+      "feels_like": -18.47,
+      "temp_min": -11.47,
+      "temp_max": -11.47,
+      "pressure": 1010,
+      "humidity": 85,
+      "sea_level": 1010,
+      "grnd_level": 910
+    },
+    "visibility": 10000,
+    "wind": {
+      "speed": 4.12,
+      "deg": 170
+    },
+    "clouds": {
+      "all": 100
+    },
+    "dt": 1798292753,
+    "sys": {
+      "type": 1,
+      "id": 983,
+      "country": "CA",
+      "sunrise": 1798308650,
+      "sunset": 1798329072
     },
     "timezone": -25200,
     "id": 6180550,
