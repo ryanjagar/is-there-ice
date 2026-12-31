@@ -6,52 +6,6 @@
     },
     "weather": [
       {
-        "id": 803,
-        "main": "Clouds",
-        "description": "broken clouds",
-        "icon": "04n"
-      }
-    ],
-    "base": "stations",
-    "main": {
-      "temp": -6.99,
-      "feels_like": -12.78,
-      "temp_min": -6.99,
-      "temp_max": -6.99,
-      "pressure": 1013,
-      "humidity": 93,
-      "sea_level": 1013,
-      "grnd_level": 1012
-    },
-    "visibility": 10000,
-    "wind": {
-      "speed": 3.9,
-      "deg": 22,
-      "gust": 4.1
-    },
-    "clouds": {
-      "all": 61
-    },
-    "dt": 1797869854,
-    "sys": {
-      "type": 1,
-      "id": 7707,
-      "country": "US",
-      "sunrise": 1797875898,
-      "sunset": 1797897632
-    },
-    "timezone": -32400,
-    "id": 5846893,
-    "name": "Haines",
-    "cod": 200
-  },
-  {
-    "coord": {
-      "lon": -135.3153,
-      "lat": 59.4554
-    },
-    "weather": [
-      {
         "id": 600,
         "main": "Snow",
         "description": "light snow",
@@ -470,6 +424,52 @@
       "country": "US",
       "sunrise": 1798653561,
       "sunset": 1798675685
+    },
+    "timezone": -32400,
+    "id": 5846893,
+    "name": "Haines",
+    "cod": 200
+  },
+  {
+    "coord": {
+      "lon": -135.3153,
+      "lat": 59.4554
+    },
+    "weather": [
+      {
+        "id": 802,
+        "main": "Clouds",
+        "description": "scattered clouds",
+        "icon": "03n"
+      }
+    ],
+    "base": "stations",
+    "main": {
+      "temp": -4.99,
+      "feels_like": -11.07,
+      "temp_min": -4.99,
+      "temp_max": -4.99,
+      "pressure": 1001,
+      "humidity": 87,
+      "sea_level": 1001,
+      "grnd_level": 1000
+    },
+    "visibility": 10000,
+    "wind": {
+      "speed": 4.87,
+      "deg": 29,
+      "gust": 6.07
+    },
+    "clouds": {
+      "all": 41
+    },
+    "dt": 1798728948,
+    "sys": {
+      "type": 1,
+      "id": 7707,
+      "country": "US",
+      "sunrise": 1798739942,
+      "sunset": 1798762160
     },
     "timezone": -32400,
     "id": 5846893,
