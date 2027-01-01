@@ -6,55 +6,6 @@
     },
     "weather": [
       {
-        "id": 600,
-        "main": "Snow",
-        "description": "light snow",
-        "icon": "13n"
-      }
-    ],
-    "base": "stations",
-    "main": {
-      "temp": -5.99,
-      "feels_like": -8.83,
-      "temp_min": -5.99,
-      "temp_max": -5.99,
-      "pressure": 1011,
-      "humidity": 97,
-      "sea_level": 1011,
-      "grnd_level": 1010
-    },
-    "visibility": 549,
-    "wind": {
-      "speed": 1.63,
-      "deg": 33,
-      "gust": 1.41
-    },
-    "snow": {
-      "1h": 0.13
-    },
-    "clouds": {
-      "all": 100
-    },
-    "dt": 1797950359,
-    "sys": {
-      "type": 1,
-      "id": 7707,
-      "country": "US",
-      "sunrise": 1797962326,
-      "sunset": 1797984061
-    },
-    "timezone": -32400,
-    "id": 5846893,
-    "name": "Haines",
-    "cod": 200
-  },
-  {
-    "coord": {
-      "lon": -135.3153,
-      "lat": 59.4554
-    },
-    "weather": [
-      {
         "id": 601,
         "main": "Snow",
         "description": "snow",
@@ -470,6 +421,55 @@
       "country": "US",
       "sunrise": 1798739942,
       "sunset": 1798762160
+    },
+    "timezone": -32400,
+    "id": 5846893,
+    "name": "Haines",
+    "cod": 200
+  },
+  {
+    "coord": {
+      "lon": -135.3153,
+      "lat": 59.4554
+    },
+    "weather": [
+      {
+        "id": 600,
+        "main": "Snow",
+        "description": "light snow",
+        "icon": "13n"
+      }
+    ],
+    "base": "stations",
+    "main": {
+      "temp": -3.99,
+      "feels_like": -6.29,
+      "temp_min": -3.99,
+      "temp_max": -3.99,
+      "pressure": 1007,
+      "humidity": 97,
+      "sea_level": 1007,
+      "grnd_level": 1006
+    },
+    "visibility": 769,
+    "wind": {
+      "speed": 1.49,
+      "deg": 178,
+      "gust": 2.4
+    },
+    "snow": {
+      "1h": 0.2
+    },
+    "clouds": {
+      "all": 100
+    },
+    "dt": 1798817140,
+    "sys": {
+      "type": 1,
+      "id": 7707,
+      "country": "US",
+      "sunrise": 1798826317,
+      "sunset": 1798848640
     },
     "timezone": -32400,
     "id": 5846893,
