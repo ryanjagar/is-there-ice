@@ -14,50 +14,6 @@
     ],
     "base": "stations",
     "main": {
-      "temp": -7.9,
-      "feels_like": -11.27,
-      "temp_min": -7.9,
-      "temp_max": -7.9,
-      "pressure": 1006,
-      "humidity": 87,
-      "sea_level": 1006,
-      "grnd_level": 919
-    },
-    "visibility": 10000,
-    "wind": {
-      "speed": 1.77,
-      "deg": 206,
-      "gust": 2.11
-    },
-    "clouds": {
-      "all": 100
-    },
-    "dt": 1798035841,
-    "sys": {
-      "country": "CA",
-      "sunrise": 1798046004,
-      "sunset": 1798068399
-    },
-    "timezone": -25200,
-    "id": 6064168,
-    "name": "Magnum Mine",
-    "cod": 200
-  },
-  {
-    "coord": {
-      "lon": -125.2317,
-      "lat": 58.8478
-    },
-    "weather": [
-      {
-        "id": 804,
-        "main": "Clouds",
-        "description": "overcast clouds",
-        "icon": "04n"
-      }
-    ],
-    "base": "stations",
-    "main": {
       "temp": -7.4,
       "feels_like": -12.47,
       "temp_min": -7.4,
@@ -433,6 +389,50 @@
       "country": "CA",
       "sunrise": 1798823587,
       "sunset": 1798846528
+    },
+    "timezone": -25200,
+    "id": 6064168,
+    "name": "Magnum Mine",
+    "cod": 200
+  },
+  {
+    "coord": {
+      "lon": -125.2317,
+      "lat": 58.8478
+    },
+    "weather": [
+      {
+        "id": 800,
+        "main": "Clear",
+        "description": "clear sky",
+        "icon": "01n"
+      }
+    ],
+    "base": "stations",
+    "main": {
+      "temp": -11.88,
+      "feels_like": -17.75,
+      "temp_min": -11.88,
+      "temp_max": -11.88,
+      "pressure": 1011,
+      "humidity": 87,
+      "sea_level": 1011,
+      "grnd_level": 922
+    },
+    "visibility": 10000,
+    "wind": {
+      "speed": 2.98,
+      "deg": 225,
+      "gust": 2.13
+    },
+    "clouds": {
+      "all": 5
+    },
+    "dt": 1798898695,
+    "sys": {
+      "country": "CA",
+      "sunrise": 1798909960,
+      "sunset": 1798933010
     },
     "timezone": -25200,
     "id": 6064168,
